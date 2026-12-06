@@ -274,13 +274,13 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 <style id="portfolio-16-hero-gallery">
 .hero-gallery{position:relative;z-index:1;width:calc(100% + 2 * var(--pad));margin:clamp(18px,2.4vh,28px) calc(-1 * var(--pad)) clamp(8px,1.5vh,16px);overflow:hidden}
 .hero-gallery-viewport{width:100%;overflow:hidden}
-.hero-gallery-track{display:flex;align-items:stretch;gap:14px;width:max-content;animation:heroGalleryScroll 112s linear infinite;will-change:transform}
+.hero-gallery-track{display:flex;align-items:stretch;gap:14px;width:max-content;animation:heroGalleryScroll 58s linear infinite;will-change:transform}
 .hero-gallery:hover .hero-gallery-track,.hero-gallery:focus-within .hero-gallery-track{animation-play-state:paused}
-.hero-gallery-item{flex:0 0 clamp(760px,76vw,1080px);height:clamp(448px,44vw,600px);overflow:hidden;border-radius:4px;background:var(--paper2);box-shadow:0 7px 20px rgba(32,33,30,.10)}
+.hero-gallery-item{flex:0 0 clamp(380px,38vw,540px);height:clamp(224px,22vw,300px);overflow:hidden;border-radius:4px;background:var(--paper2);box-shadow:0 7px 20px rgba(32,33,30,.10)}
 .hero-gallery-item img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .hero-gallery-item:nth-child(5) img,.hero-gallery-item:nth-child(7) img,.hero-gallery-item:nth-child(8) img{object-fit:contain;background:var(--paper2)}
 @keyframes heroGalleryScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:760px){.hero-gallery{width:calc(100% + 44px);margin:18px -22px 4px}.hero-gallery-track{gap:10px;animation-duration:96s}.hero-gallery-item{flex-basis:640px;height:384px}}
+@media(max-width:760px){.hero-gallery{width:calc(100% + 44px);margin:18px -22px 4px}.hero-gallery-track{gap:10px;animation-duration:48s}.hero-gallery-item{flex-basis:320px;height:192px}}
 @media(prefers-reduced-motion:reduce){.hero-gallery{overflow-x:auto}.hero-gallery-track{animation:none;transform:none}.hero-gallery-track .hero-gallery-item:nth-child(n+13){display:none}}
 </style>
 <style id="portfolio-17-case-details">.case-detail{margin:18px 0 0;padding:16px 18px;border-left:2px solid var(--accent2);background:rgba(255,255,255,.28);font-size:14px;line-height:1.65}.case-detail strong{display:block;margin-bottom:8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.case-detail ul{margin:8px 0 0;padding-left:19px}.case-detail li{margin:5px 0}.case-detail p{margin:7px 0}.case-detail a{border-bottom:1px solid var(--accent2);color:var(--accent)}@media(max-width:760px){.case-detail{padding:13px 14px;font-size:14px}}</style></head>
