@@ -530,7 +530,10 @@ updateProgress();
 const replayObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
     const el=entry.target;
-    const shouldShow=entry.isIntersecting && entry.intersectionRatio>=0.12;
+    // Use the observer's stable intersection state, not a ratio threshold.
+    // Large images/cards can have a very small intersectionRatio while visibly
+    // touching the viewport edge; ratio-based toggling caused reveal flicker.
+    const shouldShow=entry.isIntersecting;
     if(shouldShow && !el.dataset.revealActive){
       el.dataset.revealActive="1";
       el.classList.add(el.classList.contains("reveal")?"visible":"in-view");
@@ -539,7 +542,7 @@ const replayObserver=new IntersectionObserver(entries=>{
       el.classList.remove(el.classList.contains("reveal")?"visible":"in-view");
     }
   });
-},{threshold:[0,0.12],rootMargin:"-4% 0px -8% 0px"});
+},{threshold:0,rootMargin:"-2% 0px -2% 0px"});
 document.querySelectorAll(".section,.seo-case-head").forEach(el=>replayObserver.observe(el));
 document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill,.placeholder").forEach(el=>{
   el.classList.add("reveal");
