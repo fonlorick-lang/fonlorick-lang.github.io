@@ -444,9 +444,9 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 <div class="case-detail"><strong>Цели мероприятия</strong><ul><li>Мотивация персонала посредством профессионального праздника — Дня частного охранника и детектива (традиционно отмечается 11 марта).</li><li>Награждение наиболее отличившихся сотрудников по подразделениям.</li></ul></div>
 <div class="case-detail" style="margin-top:18px!important"><strong>Выполненные задачи</strong><ul><li>Разработка идеи, концепции и слогана мероприятия.</li><li>Подготовка программы мероприятия в рамках бюджета.</li><li>Подготовка сценариев для ведущего и оператора по звуку и видеоряду.</li><li>Выбор площадки для проведения мероприятия.</li><li>Подготовка технического задания дизайнеру по наградным и сувенирным материалам, корпоративным подаркам.</li><li>Мониторинг рынка услуг по изготовлению материалов.</li><li>Размещение заказов на изготовление наградных и сувенирных материалов и корпоративных подарков, ведение документации.</li><li>Организация и проведение мероприятия.</li><li>Подготовка текстовых и фотоматериалов об итогах для корпоративного журнала и интернет-ресурсов.</li></ul></div>
 </div>
-<div class="external-event-row">
-<div class="external-event-copy" aria-hidden="true"></div>
-<img class="external-event-photo" src="./assets/p3_1.webp" alt="Исходная фотография профессионального праздника «День охранника»" loading="lazy" style="grid-column:2;justify-self:stretch;width:100%;height:auto;aspect-ratio:4/3"/>
+<div class="external-event-row external-event-row--original-photo">
+<div class="external-event-spacer" aria-hidden="true"></div>
+<img class="external-event-photo" src="./assets/p3_1.webp" alt="Исходная фотография профессионального праздника «День охранника»" loading="lazy"/>
 </div>
 </div>
 </article>
@@ -673,6 +673,11 @@ document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill
 .external-event-feature{padding:0!important;overflow:hidden}
 .external-event-story{display:flex;flex-direction:column;gap:0}
 .external-event-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3vw,42px);align-items:stretch;padding:26px}
+/* Keep the archived Day of Security photo explicitly in the right-hand chessboard cell. */
+.external-event-row--original-photo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"spacer photo"!important}
+.external-event-row--original-photo .external-event-spacer{grid-area:spacer;min-width:0;min-height:300px}
+.external-event-row--original-photo .external-event-photo{grid-area:photo;grid-column:2!important;grid-row:1!important;justify-self:stretch!important;align-self:stretch!important;width:100%!important;height:100%!important;min-height:300px;aspect-ratio:4/3;object-fit:cover}
+
 .external-event-copy{min-width:0;display:flex;flex-direction:column;justify-content:center}
 .external-event-copy .project-label{display:block!important;padding:0!important;min-height:0!important}
 .external-event-copy .project-label strong{display:block;max-width:none;font-size:clamp(23px,2.2vw,31px)!important;line-height:1.2}
