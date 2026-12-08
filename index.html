@@ -347,13 +347,13 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 @media(max-width:760px){#ai .section-intro{display:block}#ai .ai-manifesto{margin-top:24px;text-align:left;font-size:34px}#ai .ai-project-grid{grid-template-columns:1fr;gap:30px}#ai .ai-project .project-label strong{font-size:20px}#ai .ai-approach{margin:36px var(--pad) 0;padding:20px}}
 </style>
 <style id="portfolio-global-content-width">
-/* GLOBAL CONTENT WIDTH — centered 1100px content area; hero slider remains full width. */
+/* GLOBAL CONTENT WIDTH — centered 1200px content area; hero slider remains full width. */
 :root{
   --pad:clamp(18px,3vw,40px);
-  --content-max:1100px;
-  --content-gutter:max(var(--pad),calc((100vw - 1100px)/2 + var(--pad)));
+  --content-max:1200px;
+  --content-gutter:max(var(--pad),calc((100vw - 1200px)/2 + var(--pad)));
 }
-/* Full-width structural bars retain their backgrounds; their contents align to the same 1400px grid. */
+/* Full-width structural bars retain their backgrounds; their contents align to the same 1200px grid. */
 .topbar,.hero,.footer{
   padding-left:var(--content-gutter)!important;
   padding-right:var(--content-gutter)!important;
@@ -379,7 +379,7 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 .seo-copy{max-width:100%}
 .web-cases{padding-top:0;padding-bottom:0}
 .web-learning-block{
-  width:calc(100% - 2 * var(--pad));max-width:1100px;
+  width:calc(100% - 2 * var(--pad));max-width:1200px;
   margin:42px auto 0;
 }
 .subsection-head{padding-top:42px;padding-bottom:24px}
@@ -387,7 +387,7 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
   padding-left:var(--content-gutter);padding-right:var(--content-gutter);
 }
 #ai .ai-approach{
-  width:calc(100% - 2 * var(--pad));max-width:1400px;
+  width:calc(100% - 2 * var(--pad));max-width:1200px;
   margin:54px auto 0;
 }
 .external-event-feature{min-width:0}
