@@ -346,6 +346,73 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 #ai .ai-approach p{max-width:950px;margin:0;font-size:16px;line-height:1.7}
 @media(max-width:760px){#ai .section-intro{display:block}#ai .ai-manifesto{margin-top:24px;text-align:left;font-size:34px}#ai .ai-project-grid{grid-template-columns:1fr;gap:30px}#ai .ai-project .project-label strong{font-size:20px}#ai .ai-approach{margin:36px var(--pad) 0;padding:20px}}
 </style>
+<style id="portfolio-global-content-width">
+/* GLOBAL CONTENT WIDTH — centered 1400px content area with shared side gutters. */
+:root{
+  --pad:clamp(18px,3vw,40px);
+  --content-max:1480px;
+  --content-gutter:max(var(--pad),calc((100vw - 1400px)/2 + var(--pad)));
+}
+/* Full-width structural bars retain their backgrounds; their contents align to the same 1400px grid. */
+.topbar,.hero,.footer{
+  padding-left:var(--content-gutter)!important;
+  padding-right:var(--content-gutter)!important;
+}
+.skills{
+  width:100%;max-width:var(--content-max);margin-left:auto;margin-right:auto;
+  padding-left:var(--pad);padding-right:var(--pad);
+}
+.section-head,.section-title-wrap,.section-intro,.project-grid,
+.seo-case-head,.seo-results,.web-cases,.subsection-head{
+  width:100%;max-width:var(--content-max);
+  margin-left:auto;margin-right:auto;
+  padding-left:var(--pad);padding-right:var(--pad);
+}
+.section-title-wrap{padding-left:12px;padding-right:12px}
+.project-grid{min-width:0}
+.seo-case-head{padding-top:14px;padding-bottom:34px}
+.seo-results{
+  width:100%;max-width:var(--content-max);
+  margin:42px auto 0;
+  padding:26px var(--pad) 30px;
+}
+.seo-copy{max-width:100%}
+.web-cases{padding-top:0;padding-bottom:0}
+.web-learning-block{
+  width:calc(100% - 2 * var(--pad));max-width:1400px;
+  margin:42px auto 0;
+}
+.subsection-head{padding-top:42px;padding-bottom:24px}
+.metrics{
+  padding-left:var(--content-gutter);padding-right:var(--content-gutter);
+}
+#ai .ai-approach{
+  width:calc(100% - 2 * var(--pad));max-width:1400px;
+  margin:54px auto 0;
+}
+.external-event-feature{min-width:0}
+.external-event-story,.external-event-photo-grid{min-width:0}
+.hero-gallery{
+  width:calc(100% + 2 * var(--content-gutter));
+  margin-left:calc(-1 * var(--content-gutter));
+  margin-right:calc(-1 * var(--content-gutter));
+}
+@media(max-width:760px){
+  .topbar,.hero,.footer{padding-left:var(--pad)!important;padding-right:var(--pad)!important}
+  .section-head,.section-title-wrap,.section-intro,.project-grid,
+  .seo-case-head,.seo-results,.web-cases,.subsection-head{
+    padding-left:var(--pad);padding-right:var(--pad)
+  }
+  .seo-results{width:100%;margin-top:24px;padding:14px var(--pad) 18px}
+  .web-learning-block{width:calc(100% - 2 * var(--pad));margin:28px auto 0}
+  #ai .ai-approach{width:calc(100% - 2 * var(--pad));margin:36px auto 0}
+  .metrics{padding-left:var(--pad);padding-right:var(--pad)}
+  .hero-gallery{
+    width:calc(100% + 2 * var(--pad));
+    margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad))
+  }
+}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
