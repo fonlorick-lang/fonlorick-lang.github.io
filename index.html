@@ -415,9 +415,13 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
     margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad))
   }
 }
-#print>.case-detail{box-sizing:border-box;width:100%;max-width:1200px;margin-left:auto;margin-right:auto}
-#promo>.case-detail{box-sizing:border-box;width:calc(100% - 2 * var(--pad));max-width:1200px;margin-left:auto;margin-right:auto}
-#engagement>.case-detail{box-sizing:border-box;width:calc(100% - 2 * var(--pad));max-width:1200px;margin-left:auto;margin-right:auto}
+/* Every standalone detail/task panel inside every portfolio section follows the same centered 1200px grid. */
+.section>.case-detail{
+  box-sizing:border-box;
+  width:calc(100% - 2 * var(--pad));
+  max-width:1200px;
+  margin:18px auto 0;
+}
 </style>
 </head>
 <body>
