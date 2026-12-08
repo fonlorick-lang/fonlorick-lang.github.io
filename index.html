@@ -392,6 +392,9 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 }
 .external-event-feature{min-width:0}
 .external-event-story,.external-event-photo-grid{min-width:0}
+/* Keep event cards and their padded inner rows within the shared 1200px content width. */
+.external-event-feature{box-sizing:border-box;width:100%;max-width:1200px;margin-left:auto;margin-right:auto}
+.external-event-row{box-sizing:border-box;width:100%;max-width:100%}
 .hero-gallery{
   width:calc(100% + 2 * var(--content-gutter));
   margin-left:calc(-1 * var(--content-gutter));
