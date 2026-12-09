@@ -433,6 +433,10 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 #media-pr .media-project-list{padding:0 var(--pad);display:flex;flex-direction:column;gap:54px}
 #media-pr .media-project-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,58px);align-items:center}
 #media-pr .media-project-visual{min-width:0}
+#media-pr .media-project-row-first .media-project-copy{order:1}
+#media-pr .media-project-row-first .media-project-visual{order:2}
+#media-pr .media-project-row-second .media-project-visual{order:1}
+#media-pr .media-project-row-second .media-project-copy{order:2}
 #media-pr .media-project-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
 #media-pr .media-project-gallery img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;filter:none;cursor:default}
 #media-pr .media-project-gallery img:first-child{grid-column:1/-1}
