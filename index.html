@@ -430,16 +430,16 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 }
 </style>
 <style id="media-project-chess-layout">
-#media-pr .media-project-list{padding:0 var(--pad);display:flex;flex-direction:column;gap:54px}
-#media-pr .media-project-row{display:flex!important;flex-direction:row!important;gap:clamp(22px,4vw,58px);align-items:center}
-#media-pr .media-project-row>.media-project-copy,#media-pr .media-project-row>.media-project-visual{display:block;flex:1 1 0;min-width:0;width:50%;max-width:50%}
+#media-pr .media-project-list{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:54px;width:100%;padding:0 var(--pad);box-sizing:border-box}
+#media-pr .media-project-row{display:flex!important;flex:0 0 100%!important;flex-direction:row!important;flex-wrap:nowrap!important;width:100%!important;max-width:100%!important;box-sizing:border-box;gap:clamp(22px,4vw,58px);align-items:center;margin:0!important}
+#media-pr .media-project-row>.media-project-copy,#media-pr .media-project-row>.media-project-visual{display:block!important;flex:1 1 50%!important;width:calc(50% - clamp(11px,2vw,29px))!important;max-width:calc(50% - clamp(11px,2vw,29px))!important;min-width:0!important;box-sizing:border-box}
 #media-pr .media-project-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
 #media-pr .media-project-gallery img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;filter:none;cursor:default}
 #media-pr .media-project-gallery img:first-child{grid-column:1/-1}
 #media-pr .media-project-single-image{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;filter:none;cursor:default}
 #media-pr .media-project-copy .project-label{padding:0;min-height:0}
 #media-pr .media-project-copy .project-description{max-width:none}
-@media(max-width:760px){#media-pr .media-project-list{gap:36px}#media-pr .media-project-row{flex-direction:column!important;gap:18px}#media-pr .media-project-row>.media-project-copy,#media-pr .media-project-row>.media-project-visual{flex:0 0 auto;width:100%;max-width:100%}#media-pr .media-project-gallery{gap:7px}}
+@media(max-width:760px){#media-pr .media-project-list{gap:36px}#media-pr .media-project-row{flex-direction:column!important;flex-wrap:nowrap!important;gap:18px}#media-pr .media-project-row>.media-project-copy,#media-pr .media-project-row>.media-project-visual{flex:0 0 auto!important;width:100%!important;max-width:100%!important}#media-pr .media-project-gallery{gap:7px}}
 </style>
 </head>
 <body>
