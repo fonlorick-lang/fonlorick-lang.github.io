@@ -813,11 +813,22 @@ document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill
   grid-template-columns:repeat(4,minmax(0,1fr));
   gap:18px;
 }
+#photo-video .photo-gallery + .subsection-head + .photo-gallery .project{
+  height:auto !important;
+  min-height:0 !important;
+  overflow:visible !important;
+  align-self:start !important;
+}
 #photo-video .photo-gallery + .subsection-head + .photo-gallery .project img{
-  width:100%;
-  height:auto;
-  aspect-ratio:auto;
-  object-fit:contain;
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  aspect-ratio:auto !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  transform:none !important;
 }
 @media(max-width:760px){
   #photo-video .photo-gallery + .subsection-head + .photo-gallery{
