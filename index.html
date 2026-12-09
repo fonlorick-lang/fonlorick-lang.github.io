@@ -807,6 +807,23 @@ document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill
  .external-event-copy .case-detail{padding:16px}
  .external-event-photo-grid{grid-template-columns:1fr;gap:18px;padding:0 18px 22px}
 }
+
+/* Infographic: four complete images per row, never crop to landscape. */
+#photo-video .photo-gallery + .subsection-head + .photo-gallery{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+#photo-video .photo-gallery + .subsection-head + .photo-gallery .project img{
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:contain;
+}
+@media(max-width:760px){
+  #photo-video .photo-gallery + .subsection-head + .photo-gallery{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
 </style>
 
 </body></html>
