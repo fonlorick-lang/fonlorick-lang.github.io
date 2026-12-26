@@ -449,9 +449,6 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 <div class="progress" id="progress"></div>
 <main id="top">
 <section class="pf-hero" aria-labelledby="portfolio-title">
-  <div class="pf-hero-media" aria-hidden="true">
-    <img src="./assets/external-event-04.jpg" alt="" fetchpriority="high">
-  </div>
   <header class="pf-nav">
     <a class="pf-brand" href="#top"><span aria-hidden="true"></span> Портфолио</a>
     <nav aria-label="Основная навигация">
@@ -462,51 +459,35 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
   <div class="pf-hero-grid">
     <div class="pf-intro">
       <p class="pf-kicker">Управление проектами и коммуникации</p>
-      <h1 id="portfolio-title"><strong>Работа на</strong><em>результат</em></h1>
+      <h1 id="portfolio-title"><strong>Работа на</strong><em>результат.</em></h1>
       <p class="pf-lead">Руководитель проектов в маркетинговых и корпоративных коммуникациях. SEO, digital и AI.</p>
-      <a class="pf-cta" href="#gallery-title">Смотреть проекты <span aria-hidden="true">↓</span></a>
+      <a class="pf-cta" href="#gallery">Смотреть проекты <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="pf-work">
+      <a class="pf-tile pf-tile-main" href="#web">
+        <img src="./assets/autograf-homepage.png" alt="Главная страница проекта АВТОграф" fetchpriority="high">
+        <span>АВТОграф <i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile pf-tile-event" href="#events">
+        <img src="./assets/external-event-01.jpg" alt="Фотография мероприятия «Зелёные команды»">
+        <span>Зелёные команды <i aria-hidden="true">↗</i></span>
+      </a>
     </div>
   </div>
 </section>
-<section class="pf-gallery" data-pf-carousel aria-labelledby="gallery-title">
-  <div class="pf-gallery-head">
-    <h2 id="gallery-title">Избранные проекты</h2>
-    <div class="pf-gallery-controls" aria-label="Управление галереей" hidden>
-      <button type="button" data-pf-prev aria-label="Предыдущий проект">←</button>
-      <button type="button" data-pf-toggle aria-label="Остановить автопрокрутку">Пауза</button>
-      <button type="button" data-pf-next aria-label="Следующий проект">→</button>
-    </div>
-  </div>
-  <div class="pf-gallery-window" tabindex="0" aria-label="Карточки проектов">
+<section class="pf-gallery" id="gallery" data-pf-carousel aria-label="Галерея проектов">
+  <div class="pf-gallery-window" aria-label="Изображения проектов">
     <div class="pf-featured">
-      <a class="pf-tile" href="#web">
-        <img src="./assets/autograf-homepage.png" alt="Главная страница проекта АВТОграф" loading="lazy">
-        <span><span>АВТОграф<small>Веб-разработка</small></span><i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="pf-tile" href="#events">
-        <img src="./assets/external-event-01.jpg" alt="Участники проекта «Зелёные команды»" loading="lazy">
-        <span><span>Зелёные команды<small>Мероприятия</small></span><i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="pf-tile" href="#print">
-        <img src="./assets/print-stometrovka.jpg" alt="Газета «Стометровка»" loading="lazy">
-        <span><span>Стометровка<small>Печатные медиа</small></span><i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="pf-tile" href="#web">
-        <img src="./assets/optimus-homepage.png" alt="Главная страница сайта OPTIMUS" loading="lazy">
-        <span><span>OPTIMUS<small>Веб-разработка</small></span><i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="pf-tile" href="#promo">
-        <img src="./assets/promo-brochure-divny-grad.jpg" alt="Развороты рекламного буклета «Дивный град»" loading="lazy">
-        <span><span>Дивный град<small>Реклама и полиграфия</small></span><i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="pf-tile" href="#ai">
-        <img src="./assets/AI_04.jpg" alt="Прототипирование и автоматизация" loading="lazy">
-        <span><span>Прототипирование<small>AI и инструменты</small></span><i aria-hidden="true">↗</i></span>
-      </a>
+      <a class="pf-tile" href="#web"><img src="./assets/autograf-homepage.png" alt="Главная страница проекта АВТОграф" loading="lazy"></a>
+      <a class="pf-tile" href="#events"><img src="./assets/external-event-01.jpg" alt="Участники проекта «Зелёные команды»" loading="lazy"></a>
+      <a class="pf-tile" href="#print"><img src="./assets/print-stometrovka.jpg" alt="Газета «Стометровка»" loading="lazy"></a>
+      <a class="pf-tile" href="#web"><img src="./assets/optimus-homepage.png" alt="Главная страница сайта OPTIMUS" loading="lazy"></a>
+      <a class="pf-tile" href="#promo"><img src="./assets/promo-brochure-divny-grad.jpg" alt="Развороты рекламного буклета «Дивный град»" loading="lazy"></a>
+      <a class="pf-tile" href="#ai"><img src="./assets/AI_04.jpg" alt="Прототипирование и автоматизация" loading="lazy"></a>
     </div>
   </div>
 </section>
-<section class="skills" id="projects" aria-label="Навигация по компетенциям и разделам сайта"><div class="skills-head"><h2 class="pf-projects-heading">Проекты</h2></div><nav class="skills-grid" aria-label="Разделы портфолио">
+<section class="skills" id="projects" aria-label="Навигация по компетенциям и разделам сайта"><nav class="skills-grid" aria-label="Разделы портфолио">
 <a class="skill" href="#digital" data-section-link="digital">SEO &amp; DIGITAL</a>
 <a class="skill" href="#web" data-section-link="web">ВЕБ-РАЗРАБОТКА</a>
 <a class="skill" href="#ai" data-section-link="ai">AI И ИНСТРУМЕНТЫ</a>
@@ -944,6 +925,6 @@ document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill
 @media(max-width:560px){.skills{padding:26px 18px 54px!important}.skills-head{margin-bottom:12px}.skills-grid{grid-template-columns:1fr!important}.skills-grid .skill{padding:14px 1px!important;font-size:15px!important}.skills-head .eyebrow{font-size:11px!important}}
 </style>
 
-<link rel="stylesheet" href="./portfolio-modern.css?v=2">
-<script src="./portfolio-modern.js?v=2" defer></script>
+<link rel="stylesheet" href="./portfolio-modern.css?v=3">
+<script src="./portfolio-modern.js?v=3" defer></script>
 </body></html>

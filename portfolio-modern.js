@@ -9,7 +9,7 @@
     }
   }, { rootMargin: "0px 0px -24px 0px" });
 
-  for (const heading of document.querySelectorAll("main > .section .section-title-wrap")) {
+  for (const heading of document.querySelectorAll("main > .section .section-title-wrap, main > .section .section-intro, .skills-grid")) {
     if (heading.getBoundingClientRect().top < innerHeight) continue;
     heading.classList.add("pf-animate", "pf-pending");
     observer.observe(heading);
@@ -20,65 +20,63 @@
   if (!carousel) return;
 
   const viewport = carousel.querySelector(".pf-gallery-window");
-  const tiles = Array.from(carousel.querySelectorAll(".pf-tile"));
-  const controls = carousel.querySelector(".pf-gallery-controls");
-  const toggle = controls.querySelector("[data-pf-toggle]");
+  const track = carousel.querySelector(".pf-featured");
+  const originals = Array.from(track.children);
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  let playing = !motion.matches;
-  let pointerInside = false;
-  let visible = false;
+  const speed = 19;
+  let previousTime = null;
+  let position = viewport.scrollLeft;
+  let visible = true;
+  let touching = false;
+  let period = 0;
 
-  function move(direction) {
-    const current = viewport.scrollLeft;
-    const max = viewport.scrollWidth - viewport.clientWidth;
-    const edge = viewport.getBoundingClientRect().left;
-    const stops = tiles.map(tile => Math.min(max, current + tile.getBoundingClientRect().left - edge));
-    const next = direction > 0
-      ? stops.find(offset => offset > current + 3) ?? 0
-      : stops.findLast(offset => offset < current - 3) ?? max;
-    viewport.scrollTo({ left: next, behavior: motion.matches ? "instant" : "smooth" });
+  const copies = originals.map(tile => {
+    const copy = tile.cloneNode(true);
+    copy.dataset.pfCopy = "";
+    copy.tabIndex = -1;
+    copy.setAttribute("aria-hidden", "true");
+    track.append(copy);
+    return copy;
+  });
+
+  function resize() {
+    period = copies[0].getBoundingClientRect().left - originals[0].getBoundingClientRect().left;
   }
 
-  function updateToggle() {
-    toggle.textContent = playing ? "Пауза" : "Пуск";
-    toggle.setAttribute("aria-label", playing ? "Остановить автопрокрутку" : "Включить автопрокрутку");
+  function updateMotion() {
+    for (const copy of copies) copy.hidden = motion.matches;
+    position = viewport.scrollLeft;
+    previousTime = null;
+    resize();
   }
 
-  controls.hidden = false;
-  updateToggle();
-  controls.querySelector("[data-pf-prev]").addEventListener("click", () => move(-1));
-  controls.querySelector("[data-pf-next]").addEventListener("click", () => move(1));
-  toggle.addEventListener("click", () => {
-    playing = !playing;
-    updateToggle();
-  });
-  carousel.addEventListener("pointerenter", event => { if (event.pointerType === "mouse") pointerInside = true; });
-  carousel.addEventListener("pointerleave", () => { pointerInside = false; });
-  carousel.addEventListener("focusin", event => {
-    if (viewport.contains(event.target) && playing) {
-      playing = false;
-      updateToggle();
-    }
-  });
-  viewport.addEventListener("pointerdown", event => {
-    if (event.pointerType !== "mouse" && playing) {
-      playing = false;
-      updateToggle();
-    }
-  });
-  motion.addEventListener("change", event => {
-    if (event.matches) {
-      playing = false;
-      updateToggle();
-    }
-  });
-
+  updateMotion();
+  motion.addEventListener("change", updateMotion);
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(resize).observe(viewport);
+  }
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(viewport);
-  } else {
-    visible = true;
   }
-  setInterval(() => {
-    if (playing && visible && !pointerInside && !document.hidden) move(1);
-  }, 4200);
+
+  viewport.addEventListener("touchstart", () => { touching = true; }, { passive: true });
+  const endTouch = () => { touching = false; };
+  viewport.addEventListener("touchend", endTouch, { passive: true });
+  viewport.addEventListener("touchcancel", endTouch, { passive: true });
+
+  function advance(time) {
+    const elapsed = previousTime === null ? 0 : Math.min(time - previousTime, 50);
+    previousTime = time;
+    const element = document.activeElement;
+    const keyboardFocus = viewport.contains(element) && element.matches(":focus-visible");
+    const actual = viewport.scrollLeft;
+    if (Math.abs(actual - position) > 2) position = actual;
+    if (!motion.matches && visible && !touching && !keyboardFocus && !document.hidden && period > 0) {
+      position = (position + elapsed * speed / 1000) % period;
+      viewport.scrollLeft = position;
+    }
+    requestAnimationFrame(advance);
+  }
+
+  requestAnimationFrame(advance);
 })();
