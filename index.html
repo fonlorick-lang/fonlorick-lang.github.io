@@ -448,22 +448,65 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 <body>
 <div class="progress" id="progress"></div>
 <main id="top">
-<section class="hero">
-<h1 class="hero-title">Работа на результат</h1>
-<div aria-label="Галерея проектов" class="hero-gallery" role="region">
-<div class="hero-gallery-viewport">
-<div class="hero-gallery-track"><div class="hero-gallery-item"><img alt="Сайт АВТОграф" loading="eager" src="./assets/autograf-homepage.png?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Зелёные команды" loading="eager" src="./assets/external-event-01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День охранника" loading="eager" src="./assets/Security_01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Газета «Стометровка»" loading="eager" src="./assets/print-stometrovka.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Сайт OPTIMUS" loading="eager" src="./assets/optimus-homepage.png?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День добрых сердец" loading="eager" src="./assets/Secur_01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Зелёные команды" loading="eager" src="./assets/external-event-02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День охранника" loading="eager" src="./assets/Security_02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Рекламный буклет «Дивный град»" loading="eager" src="./assets/promo-brochure-divny-grad.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День добрых сердец" loading="eager" src="./assets/Secur_02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Буклет «ФАЛЬК Техникс»" loading="eager" src="./assets/promo-brochure-falck-technics.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Сайт АВТОграф" loading="eager" src="./assets/autograf-homepage.png?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Зелёные команды" loading="eager" src="./assets/external-event-01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День охранника" loading="eager" src="./assets/Security_01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Газета «Стометровка»" loading="eager" src="./assets/print-stometrovka.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Сайт OPTIMUS" loading="eager" src="./assets/optimus-homepage.png?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День добрых сердец" loading="eager" src="./assets/Secur_01.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Зелёные команды" loading="eager" src="./assets/external-event-02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День охранника" loading="eager" src="./assets/Security_02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Рекламный буклет «Дивный град»" loading="eager" src="./assets/promo-brochure-divny-grad.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="День добрых сердец" loading="eager" src="./assets/Secur_02.jpg?v=20261209-7"/></div><div class="hero-gallery-item"><img alt="Буклет «ФАЛЬК Техникс»" loading="eager" src="./assets/promo-brochure-falck-technics.jpg?v=20261209-7"/></div></div>
-</div>
-</div>
-<div class="hero-bottom">
-<div>
-<div class="role">Руководитель проектов / Специалист по маркетинговым и корпоративным коммуникациям / SEO, Digital, AI</div>
-
-</div>
-
-</div>
+<section class="pf-hero" aria-labelledby="portfolio-title">
+  <div class="pf-hero-media" aria-hidden="true">
+    <img src="./assets/external-event-04.jpg" alt="" fetchpriority="high">
+  </div>
+  <header class="pf-nav">
+    <a class="pf-brand" href="#top"><span aria-hidden="true"></span> Портфолио</a>
+    <nav aria-label="Основная навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#contact">Контакты <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <div class="pf-hero-grid">
+    <div class="pf-intro">
+      <p class="pf-kicker">Управление проектами и коммуникации</p>
+      <h1 id="portfolio-title"><strong>Работа на</strong><em>результат</em></h1>
+      <p class="pf-lead">Руководитель проектов в маркетинговых и корпоративных коммуникациях. SEO, digital и AI.</p>
+      <a class="pf-cta" href="#gallery-title">Смотреть проекты <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
 </section>
-<section class="skills" aria-label="Навигация по компетенциям и разделам сайта"><div class="skills-head"><span class="eyebrow">Компетенции</span><span class="eyebrow">От идеи до результата</span></div><nav class="skills-grid" aria-label="Разделы портфолио">
+<section class="pf-gallery" data-pf-carousel aria-labelledby="gallery-title">
+  <div class="pf-gallery-head">
+    <h2 id="gallery-title">Избранные проекты</h2>
+    <div class="pf-gallery-controls" aria-label="Управление галереей" hidden>
+      <button type="button" data-pf-prev aria-label="Предыдущий проект">←</button>
+      <button type="button" data-pf-toggle aria-label="Остановить автопрокрутку">Пауза</button>
+      <button type="button" data-pf-next aria-label="Следующий проект">→</button>
+    </div>
+  </div>
+  <div class="pf-gallery-window" tabindex="0" aria-label="Карточки проектов">
+    <div class="pf-featured">
+      <a class="pf-tile" href="#web">
+        <img src="./assets/autograf-homepage.png" alt="Главная страница проекта АВТОграф" loading="lazy">
+        <span><span>АВТОграф<small>Веб-разработка</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile" href="#events">
+        <img src="./assets/external-event-01.jpg" alt="Участники проекта «Зелёные команды»" loading="lazy">
+        <span><span>Зелёные команды<small>Мероприятия</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile" href="#print">
+        <img src="./assets/print-stometrovka.jpg" alt="Газета «Стометровка»" loading="lazy">
+        <span><span>Стометровка<small>Печатные медиа</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile" href="#web">
+        <img src="./assets/optimus-homepage.png" alt="Главная страница сайта OPTIMUS" loading="lazy">
+        <span><span>OPTIMUS<small>Веб-разработка</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile" href="#promo">
+        <img src="./assets/promo-brochure-divny-grad.jpg" alt="Развороты рекламного буклета «Дивный град»" loading="lazy">
+        <span><span>Дивный град<small>Реклама и полиграфия</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+      <a class="pf-tile" href="#ai">
+        <img src="./assets/AI_04.jpg" alt="Прототипирование и автоматизация" loading="lazy">
+        <span><span>Прототипирование<small>AI и инструменты</small></span><i aria-hidden="true">↗</i></span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="skills" id="projects" aria-label="Навигация по компетенциям и разделам сайта"><div class="skills-head"><h2 class="pf-projects-heading">Проекты</h2></div><nav class="skills-grid" aria-label="Разделы портфолио">
 <a class="skill" href="#digital" data-section-link="digital">SEO &amp; DIGITAL</a>
 <a class="skill" href="#web" data-section-link="web">ВЕБ-РАЗРАБОТКА</a>
 <a class="skill" href="#ai" data-section-link="ai">AI И ИНСТРУМЕНТЫ</a>
@@ -475,7 +518,7 @@ body :where(p,li,a,span,small,figcaption,.tag,.section-index,.eyebrow,
 <a class="skill" href="#photo-video" data-section-link="photo-video">ВИЗУАЛЬНЫЙ КОНТЕНТ</a>
 
 </nav></section>
-<div class="marquee"><div>STRATEGY ✳ CONTENT ✳ DIGITAL ✳ COMMUNICATIONS ✳ PROJECT MANAGEMENT ✳ STRATEGY ✳ CONTENT ✳ DIGITAL ✳ COMMUNICATIONS ✳ PROJECT MANAGEMENT ✳ </div></div>
+
 <section class="section" id="digital"><div class="section-head"><span class="section-index">SEO · DIGITAL · ANALYTICS</span></div><div class="section-title-wrap"><h2 class="section-title">SEO <em>&amp;</em> DIGITAL</h2></div><div class="seo-case-head"><div class="seo-case-title"><h3>АВТОграф Инструментальные Решения</h3><p>Интернет-магазин станков, инструмента и станочной оснастки для фрезерных, токарных, шлифовальных, слесарно-монтажных, резьбонарезных работ</p><a href="https://cnc.su" rel="noopener" target="_blank">cnc.su ↗</a></div></div><div class="seo-results"><p class="seo-intro-line">SEO-продвижение и развитие интернет-магазина: комплексная работа над поисковой видимостью, структурой и привлечением целевой аудитории.</p><figure class="seo-chart"><img alt="График динамики посещаемости, органического трафика и заявок с февраля 2022 по февраль 2025" src="./assets/autograf-growth.png"/><figcaption>Динамика показателей за февраль 2022–2025.</figcaption></figure><p class="seo-infographic-note"><em>* Снижение общего трафика связано с устранением паразитного бот-трафика. Количество лидов продолжило расти за счет повышения качества органического трафика.</em></p><div class="seo-copy"><p>Рост числа квалифицированных обращений обеспечен за счёт SEO-продвижения и развития органического канала.</p><p>В графике представлены исключительно показатели органического поиска — без учёта периодических запусков рекламных кампаний в Яндекс Директ. Данный проект на начало 2025 года не предусматривал оптимизацию под нейровыдачу (ответы ИИ прямо в поиске) и защиту от зеро-клика (когда пользователь не переходит на сайт, получая необходимую информацию из ответа, сгенерированного ИИ-поисковиком). В новых проектах продвижение строится с учетом нейровыдачи, включая разметку Schema.org (приоритет в цитировании) и защиту от зеро-клика (краткий тезис для ИИ, подробности уже на сайте + возможный интерактив для удержания клиента).</p></div></div></section>
 <section class="section" id="web"><div class="section-head"><span class="section-index">WEB DEVELOPMENT</span></div><div class="section-title-wrap"><h2 class="section-title">ВЕБ-<em>РАЗРАБОТКА</em></h2></div><div class="section-intro"><p>Создание и развитие сайтов: от определения задач и структуры до контента, технической реализации и продвижения.</p></div><div class="web-cases"><article class="web-case reveal"><header class="web-case-head"><h3>АВТОграф Инструментальные Решения</h3><p>Интернет-магазин станков, инструмента и станочной оснастки для фрезерных, токарных, шлифовальных, слесарно-монтажных, резьбонарезных работ</p><a href="https://cnc.su" rel="noopener" target="_blank">cnc.su ↗</a></header><figure class="web-case-screen"><img alt="Главная страница интернет-магазина АВТОграф Инструментальные Решения" loading="lazy" src="./assets/autograf-homepage.png"/><figcaption>Главная страница сайта</figcaption></figure><div class="web-case-detail"><h4>Разработка сайта под ключ:</h4><ol><li>Регистрация домена.</li><li>Выбор и согласование решения (выбрали 1С Битрикс для стабильной интеграции с 1С в части обновления ассортимента, остатков, розничных цен и обработки заказов).</li><li>Развертывание и настройка сайта (первоначально помогало интернет-агентство - далее самостоятельно).</li><li>Оформление и наполнение сайта.</li><li>Интеграция с 1С (при поддержке программиста 1С).</li><li>Администрирование, доработки, поддержка пользователей.</li></ol></div></article><article class="web-case reveal"><header class="web-case-head"><h3>OPTIMUS (компания «ВидерКрафт»)</h3><p>Интернет-магазин автосервисного, подъемного, гидравлического, пневматического, окрасочного, вентиляционного оборудования и инструмента.</p><a href="https://optimus.su" rel="noopener" target="_blank">optimus.su ↗</a></header><figure class="web-case-screen"><img alt="Главная страница интернет-магазина OPTIMUS компании «ВидерКрафт»" loading="lazy" src="./assets/optimus-homepage.png"/><figcaption>Главная страница сайта</figcaption></figure><div class="web-case-detail"><h4>Разработка сайта под ключ:</h4><ol><li>Регистрация домена.</li><li>Выбор и согласование решения (выбрали 1С Битрикс для стабильной интеграции с 1С в части обновления ассортимента, остатков, розничных цен и обработки заказов).</li><li>Развертывание и настройка сайта.</li><li>Оформление и наполнение сайта.</li><li>Интеграция с 1С (при поддержке программиста 1С).</li><li>Интеграция с Битрикс24 для обработки рекламаций и заявок на ремонтные услуги.</li><li>Создание кабинета для региональных дилеров - с возможностью просмотра каталога с персональной скидкой на товары и получения полной выгрузки для своих сайтов.</li><li>Администрирование и поддержка пользователей.</li></ol><p class="web-case-note">Все работы по сайту, кроме отдельных задач, связанных с программированием 1С и разработкой дизайнерских и фотоматериалов для каталога, выполнил самостоятельно.</p></div></article></div><aside aria-labelledby="web-learning-title" class="web-learning-block reveal"><div class="web-learning-kicker">ОБУЧЕНИЕ И РАЗВИТИЕ</div><p>Прошел двухгодичное обучение по направлению <strong>веб-разработчик</strong> в компании GeekBrains (2021-23 гг).</p><p>Освоил HTML5 и CSS3, JavaScript, работу с базами данных и основы программирования.</p><p>Самостоятельно изучил основы программирования на Python.</p><p>С 2026 года освоил создание сайтов с помощью ИИ (Claude, ChatGPT).</p></aside></section>
 <section class="section" id="ai"><div class="section-head"><span class="section-index">AI · AUTOMATION</span></div><div class="section-title-wrap"><h2 class="section-title"><em>AI</em> И ИНСТРУМЕНТЫ</h2></div><div class="section-intro"><p>Искусственный интеллект — дополнительный инструмент профессиональной практики. Использую AI для решения прикладных задач в маркетинге, коммуникациях, создании контента и разработке цифровых продуктов.</p><div class="ai-manifesto">HUMAN<br/><span>IDEAS × AI</span></div></div><div class="project-grid ai-project-grid">
@@ -901,4 +944,6 @@ document.querySelectorAll(".project,.web-case,.web-learning-block,.metric,.skill
 @media(max-width:560px){.skills{padding:26px 18px 54px!important}.skills-head{margin-bottom:12px}.skills-grid{grid-template-columns:1fr!important}.skills-grid .skill{padding:14px 1px!important;font-size:15px!important}.skills-head .eyebrow{font-size:11px!important}}
 </style>
 
+<link rel="stylesheet" href="./portfolio-modern.css?v=2">
+<script src="./portfolio-modern.js?v=2" defer></script>
 </body></html>
